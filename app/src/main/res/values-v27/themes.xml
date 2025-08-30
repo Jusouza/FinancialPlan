@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.FinancialPlan" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="statusBarBackground">@color/background_gradient_start</item>
+        <item name="android:navigationBarColor">@color/background_gradient_start</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
